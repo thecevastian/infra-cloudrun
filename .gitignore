@@ -1,0 +1,16 @@
+# Carpeta de providers descargados (se regenera con terraform init)
+.terraform/
+
+# State: NUNCA a Git
+*.tfstate
+*.tfstate.*
+
+# Planes guardados con -out
+*.tfplan
+
+# Logs de errores
+crash.log
+crash.*.log
+
+# Sistema
+.DS_Store
